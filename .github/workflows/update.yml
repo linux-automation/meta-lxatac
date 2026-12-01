@@ -23,7 +23,7 @@ jobs:
           git config user.name "Recipe Updater Bot"
 
       - name: Create a new branch
-        run: git checkout -b "update/recipes-$(date +%Y%m%d)"
+        run: git checkout -b "update/recipes-$(date +%Y%m%d-%H%M%S)"
 
       - name: Run update script
         run: python3 -u tools/update/update.py tools/update/recipes.yaml
