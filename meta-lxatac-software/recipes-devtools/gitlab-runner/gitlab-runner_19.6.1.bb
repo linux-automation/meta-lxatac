@@ -9,8 +9,8 @@ SRC_URI = "\
     file://gitlab-runner.service \
     "
 
-# Commit created 2026-11-17 02:56:02 +0000
-SRCREV = "9e4c6b50fd8a81ceaf2ee5c0b4d5d1c6c16067b0"
+# Commit created 2026-11-24 09:49:10 +0000
+SRCREV = "9afb29f820608764d0f424eaaf388151d78c5355"
 SRCBRANCH = "19-6-stable"
 
 RDEPENDS:${PN}:append = " git"
