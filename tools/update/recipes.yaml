@@ -55,9 +55,3 @@ recipes:
     git_branch:
       url: "https://github.com/linux-automation/tacd.git"
       branch: main
-
-  - recipe: "meta-lxatac-software/recipes-support/bcu/bcu_%.bbappend"
-    github_release:
-      project: "nxp-imx/bcu"
-      version_pattern: "^bcu_(1\\.1[\\.\\d+]*)$"
-      version_order: semver
