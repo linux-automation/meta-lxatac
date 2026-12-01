@@ -18,8 +18,9 @@ BRANCH_PRIORITIES = tuple(
         ("master", 9998),
         ("release.*", 9997),
         ("stable.*", 9996),
-        (".*release", 9995),
-        (".*stable", 9994),
+        ("(\\d+-)+stable", 9995),
+        (".*release", 9994),
+        (".*stable", 9993),
         ("bugfix.*", 6001),
         ("hotfix.*", 6000),
         # The default is 5000
