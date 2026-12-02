@@ -35,3 +35,9 @@
 ##        ('3-2', 'platform-5800d000.usb-usb-0:1.3.2'),
 ##        ('3-3', 'platform-5800d000.usb-usb-0:1.3.3'),
 ##        ('3-4', 'platform-5800d000.usb-usb-0:1.3.4')] %}
+
+## LXA IOBus 4DO-3DI-3AI devices connected to this LXA TAC:
+## List the node IDs of your devices:
+##{% set lxa_iobus_4do3di3ai.node_ids = [
+##        "4DO-3DI-3AI-00005.00038",
+##        "4DO-3DI-3AI-00005.00042"] %}
