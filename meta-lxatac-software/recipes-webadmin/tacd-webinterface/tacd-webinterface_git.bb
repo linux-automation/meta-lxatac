@@ -6,7 +6,7 @@ LIC_FILES_CHKSUM = " \
 "
 
 # Commit created 2026-11-24 10:51:03 +0100
-SRCREV = "16f05c671e74afb082038c4c6a0f89bb650124fb"
+SRCREV = "0e2a74dc9757f05e0a6ecd21051190a7d2a21fde"
 PV = "0.1.0+git${SRCPV}"
 
 S = "${UNPACKDIR}/${BP}/web"
