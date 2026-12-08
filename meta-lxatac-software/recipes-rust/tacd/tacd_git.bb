@@ -5,8 +5,8 @@ DEFAULT_PREFERENCE = "-1"
 
 SRC_URI += "git://github.com/linux-automation/tacd.git;protocol=https;branch=main"
 
-# Commit created 2026-11-24 10:51:03 +0100
-SRCREV = "16f05c671e74afb082038c4c6a0f89bb650124fb"
+# Commit created 2026-12-07 10:49:19 +0100
+SRCREV = "0e2a74dc9757f05e0a6ecd21051190a7d2a21fde"
 PV = "0.1.0+git${SRCPV}"
 
 CARGO_SRC_DIR = ""
