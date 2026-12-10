@@ -1,3 +1,11 @@
+# With the new layer.conf format, variables set in a layer.conf no longer
+# leak into recipes of other layers. These variables are consumed by
+# rauc-conf.bb (meta-rauc), so the defaults are provided via this bbappend
+# instead. Customization layers can still override them via their own
+# configuration (a plain "=" assignment always wins over "=?").
+RAUC_KEYRING_FILE ?= "${LAYERDIR_meta-lxatac-bsp}/recipes-core/rauc/files/devel.cert.pem"
+RAUC_CERT_ENABLE ?= "stable.cert.pem"
+
 FILESEXTRAPATHS:prepend := "${THISDIR}/files:"
 
 DEPENDS += "openssl-native"
