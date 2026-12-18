@@ -99,6 +99,9 @@ lxatac-usb-ports-p{{idx}}:
   USBVideo:
     match:
       '@ID_PATH': '{{sysfs}}'
+  USBNetworkInterface:
+    match:
+      '@ID_PATH': '{{sysfs}}'
 ## Extra USB Ports exported as separate interfaces on the same USB port
 {% for if in [ '1', '2', '3'] %}
 lxatac-usb-ports-p{{idx}}.{{if}}:
