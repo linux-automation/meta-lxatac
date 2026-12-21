@@ -15,7 +15,7 @@ DEPENDS += "nodejs-native"
 
 # Allow npm to download packages from the internet, since the npmsw fetcher
 # is no longer supported and we use npm to fetch packages instead.
-do_compile[network] = "1"
+do_compile[network] = True
 
 do_compile() {
     npm ci .
