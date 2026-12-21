@@ -7,7 +7,7 @@ SRC_URI += " \
 
 COMPATIBLE_MACHINE = "lxatac"
 
-DEPENDS:append = " panel-shineworld-lh133k"
+DEPENDS:append = " panel-shineworld-lh133k coreutils-native"
 
 do_copy_fw() {
     mkdir -p ${UNPACKDIR}/env/firmware/
