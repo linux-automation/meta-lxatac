@@ -5,7 +5,7 @@ SUMMARY = "Export USB Gadget functions over the TAC USB-C connector"
 
 PACKAGE_ARCH = "${MACHINE_ARCH}"
 
-INHIBIT_DEFAULT_DEPS = "1"
+INHIBIT_DEFAULT_DEPS = True
 
 RDEPENDS:${PN} = " \
     bash \
