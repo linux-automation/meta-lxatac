@@ -7,56 +7,53 @@
 SRC_URI += "\
     gomod://cel.dev/expr;version=v0.25.3;sha256sum=f70839b31938413671e1f9a01e675272fb4707741c569e31684a79143b808155 \
     gomod://cloud.google.com/go;version=v0.123.0;sha256sum=e9c9509cf75beb9516795eeb113d01a20e2a71496a66ed736b6ed2a516878d52 \
-    gomod://cloud.google.com/go/auth;version=v0.24.1;sha256sum=a04d4683890bf0ee87412052fbf3714f269ec32610e2af10e3c2d8613966aec6 \
-    gomod://cloud.google.com/go/auth/oauth2adapt;version=v0.3.0;sha256sum=4c991104cea02fe9f2aba1d177a691b57f5988ecf63aee4aefa05b77b0fd405a \
+    gomod://cloud.google.com/go/auth;version=v0.24.4;sha256sum=d6be3b221d8c544b6913d726420b61382d3a41613c522586ecd204e1bea4fcfd \
+    gomod://cloud.google.com/go/auth/oauth2adapt;version=v0.3.1;sha256sum=8855fd4b18f5c557517363cb9ddfa9e7c2201428ffcb3056b36bffe4fbf3309c \
     gomod://cloud.google.com/go/compute/metadata;version=v0.10.0;sha256sum=5814f9cc62d49d73e213091485cf977037ec4c219d1d831422c24f2f40735346 \
     gomod://cloud.google.com/go/iam;version=v1.15.1;sha256sum=4bc47493aeac6284680800927a5539655c7997c456cc62d58a555b37c57b7145 \
-    gomod://cloud.google.com/go/monitoring;version=v1.30.0;sha256sum=5726b06143f5a46007f514f0755911543752b674dbd0a08170ce4f0de2d2564f \
+    gomod://cloud.google.com/go/monitoring;version=v1.31.0;sha256sum=21d4f60533e6598b3f4d0c95e2969ac53e297c5de2af8a040645e0bed2ab0899 \
     gomod://cloud.google.com/go/secretmanager;version=v1.24.0;sha256sum=451ab37380c1185c37237ee6754a8e4cfa7332e989fa7e03aca0ff6464f4a84b \
-    gomod://cloud.google.com/go/storage;version=v1.70.0;sha256sum=3def1dd1938be169fe8581f9952cdaad0b0d1c0a4af5bc4893ee79523089c65b \
+    gomod://cloud.google.com/go/storage;version=v1.71.1;sha256sum=061ad62cd88c8e6006ead25becd0cd4262861cdfd5ccdecee60ae52478751779 \
     gomod://dario.cat/mergo;version=v1.0.2;sha256sum=67d2e9d83ca57d3a8ce1a0e0e626a7c03753b3966b58b41b95e97ca4e7b2c640 \
     gomod://github.com/Azure/azure-sdk-for-go/sdk/azcore;version=v1.24.0;sha256sum=436f1ce6f8eefdc1d56082abe7a7c85d107609e535ded6371f4c182100dfe74a \
     gomod://github.com/Azure/azure-sdk-for-go/sdk/azidentity;version=v1.15.0;sha256sum=818f833ae8f19c24b0f5f8c34f31ef910c5d4280802dda1f43a8a60cc07a6ae4 \
     gomod://github.com/Azure/azure-sdk-for-go/sdk/internal;version=v1.13.0;sha256sum=206818577e4ffcc34cbd55da36e52194226dc3a561817b4df422f42870506113 \
     gomod://github.com/Azure/azure-sdk-for-go/sdk/security/keyvault/azsecrets;version=v1.5.1;sha256sum=520f1e6308b87fc1d0b832f88ebfd7a24fc563e61a2d6cd53d34f6ff63d9d2af \
     gomod://github.com/Azure/azure-sdk-for-go/sdk/security/keyvault/internal;version=v1.2.0;sha256sum=fea8b9a6517633da1b023698f9be20868fa21ef5886847bc9a939fbac89c7dee \
-    gomod://github.com/Azure/azure-sdk-for-go/sdk/storage/azblob;version=v1.8.3;sha256sum=c5bbb859cd439a0f6e98937672c000cd10f0c8d775103735686e2686a08aef13 \
+    gomod://github.com/Azure/azure-sdk-for-go/sdk/storage/azblob;version=v1.8.4;sha256sum=d5bfdf57bb1d1788bd32b600b6acbbf7c95450153c2ea37dcd59f07b32b25bdf \
     gomod://github.com/Azure/azure-sdk-for-go/sdk/storage/internal;version=v0.1.0;sha256sum=ed9ddcf29aa291539b96dd81e93c66ed556cec018fdee0d93116efcb49e6d4cc \
-    gomod://github.com/Azure/go-ntlmssp;version=v0.1.1;sha256sum=3b80d75f2e559d6568163e6da8119cb7118fc60288b0f62c80829ea855e1b4e5 \
+    gomod://github.com/Azure/go-ntlmssp;version=v0.1.2-0.20260824092057-1c8077778c2c;sha256sum=fa67de9267c815cda001d80fd1940e128ed33b6d123c8dd984eac32a119dba00 \
     gomod://github.com/AzureAD/microsoft-authentication-library-for-go;version=v1.10.1;sha256sum=adc8dd050c3f5b194f49b40ff9c9138da3e67b112f76c1fb77d8ce650def4e41 \
     gomod://github.com/BurntSushi/toml;version=v1.6.0;sha256sum=01f03d6c3f4bfee108bda3202407b54ac0c295b8302a1315512f12ac05011fd8 \
     gomod://github.com/ChrisTrenkamp/goxpath;version=v0.0.0-20210404020558-97928f7e12b6;sha256sum=b6c411d1248bc950a5b07fffceabae8fe745913a09834c8b3acdd2a2c9dff0eb \
-    gomod://github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp;version=v1.35.0;sha256sum=55c71ad8e35445c18d0c30e03de13896393446a63d06b8c6b3aa59c961208424 \
-    gomod://github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric;version=v0.57.0;sha256sum=52a49b23d1cf625b39b03018684546814dcda532d6ad6da9aadbfd3df419b42f \
-    gomod://github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping;version=v0.57.0;sha256sum=2d24f5866c4d9978043bf7c830aa09ac17fc3eb3916e9dd1e9edb2078e61e922 \
+    gomod://github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric;version=v0.63.0;sha256sum=4d9a475cd857abf251a753e12461382a1349c0930daa500a79be19426317dc64 \
+    gomod://github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping;version=v0.63.0;sha256sum=2eef68789a5c52f6e6dfe6101421c2398dd75533c0133157ddcf513c184c4f0a \
     gomod://github.com/KimMachineGun/automemlimit;version=v1.0.1;sha256sum=02f2e79ba7c4d4326754df38e3d9be19a7f857f6e52d54d0fff5de914a2c16ae \
     gomod://github.com/ProtonMail/go-crypto;version=v1.5.2;sha256sum=6ce5df4da97350b69637df5918fa1431816180ca1ab3a9850b3f69c14575a7e8 \
-    gomod://github.com/apache/arrow-go/v18;version=v18.7.0;sha256sum=3c0ac1b2e30e5fcfce25116880f30cbfd6d70437f593ba209e29211f9d40a542 \
-    gomod://github.com/aws/aws-sdk-go-v2;version=v1.47.0;sha256sum=86316f5160d058070acc82beb4225ee9c3bd0244826cd650506eeb805be8864c \
-    gomod://github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream;version=v1.7.20;sha256sum=bd715c4dd8a605f44bdde484e0b59eb43815040d948527d61da01792977ff9ec \
-    gomod://github.com/aws/aws-sdk-go-v2/config;version=v1.32.25;sha256sum=f5be4776559349d4e16c0cf2dcd4b0d95277efda8c0b1017ce193c97ea3379b1 \
-    gomod://github.com/aws/aws-sdk-go-v2/credentials;version=v1.20.5;sha256sum=7416fec887b9681feb4aad5eb8248589cde210a65f711600df8c06dbf9e7c425 \
-    gomod://github.com/aws/aws-sdk-go-v2/feature/ec2/imds;version=v1.20.0;sha256sum=a7e436ec8ab20d8debc95681b7c7915c39c098c3b7e38a84a32a10a903859584 \
-    gomod://github.com/aws/aws-sdk-go-v2/feature/s3/transfermanager;version=v0.2.3;sha256sum=ce0c6949976a1df132519364c28c7e4b341debcc5dabe072df4745b792620106 \
-    gomod://github.com/aws/aws-sdk-go-v2/internal/configsources;version=v1.5.3;sha256sum=03061e5b669d0809ef0b96bf9bc14a8ed822a648932f9634783d3b93e1c709a1 \
-    gomod://github.com/aws/aws-sdk-go-v2/internal/endpoints/v2;version=v2.8.3;sha256sum=34cdeb5d32175e9e7d3c9d9bfb4f0aaf1e7fc112efb1e40dd52cc74d0e71abb2 \
-    gomod://github.com/aws/aws-sdk-go-v2/internal/v4a;version=v1.5.3;sha256sum=ae2c3903b5ce6d2363da1743cc4e3fe4364cdcdd7358cbc6b29e7075404f2e43 \
-    gomod://github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding;version=v1.13.19;sha256sum=cd55f71c785b8d9b08ae8eeb8d9803e38a4c6f4905c1cf9ff54a30f1cd5c858d \
-    gomod://github.com/aws/aws-sdk-go-v2/service/internal/checksum;version=v1.11.3;sha256sum=5090b63387b29153ba6336131021d80a47ec030ef6c7af09893cc6b79e709a35 \
-    gomod://github.com/aws/aws-sdk-go-v2/service/internal/presigned-url;version=v1.14.3;sha256sum=80eb7bb3b353f93ba38c961750ec5e350bd07d68907dc76c8ea24705c75fa4a8 \
-    gomod://github.com/aws/aws-sdk-go-v2/service/internal/s3shared;version=v1.20.3;sha256sum=1abd4d6fa512f75272518b24914d4b50b2314660a06d19551f75035401f4d165 \
-    gomod://github.com/aws/aws-sdk-go-v2/service/s3;version=v1.113.1;sha256sum=cce2aa45da9b2f0a4e41384c4255ffa210d44da27d41e8cae283a19eeb214711 \
-    gomod://github.com/aws/aws-sdk-go-v2/service/secretsmanager;version=v1.47.0;sha256sum=72d7ac03db30b3c7b6d83612be745086793a4a8b91e3ecbae7f79199c3acb3bb \
-    gomod://github.com/aws/aws-sdk-go-v2/service/signin;version=v1.10.0;sha256sum=ae52f22eb436d1790b68553ea46067ab481d894bfc3b2349cd7561305dec8b4c \
-    gomod://github.com/aws/aws-sdk-go-v2/service/sso;version=v1.38.0;sha256sum=c479a781b8f851a9e86c272c7fb96a83e17229f07cae05addfd8574ae373f414 \
-    gomod://github.com/aws/aws-sdk-go-v2/service/ssooidc;version=v1.43.0;sha256sum=5b04bfe49ef9d167539bcbb4b4a9d768ea7baf6237e79bd6d8b005a3a336db7e \
-    gomod://github.com/aws/aws-sdk-go-v2/service/sts;version=v1.51.0;sha256sum=1812bd9ea22bd880ff947ff7b739f0bf8ff6114b907a5fb56bd3df1c12821b18 \
-    gomod://github.com/aws/smithy-go;version=v1.28.1;sha256sum=88b0cddd5c35c76652b846b3a8ad2cbe52db0738af592e791976f1ac590750de \
+    gomod://github.com/apache/arrow-go/v18;version=v18.8.0;sha256sum=b995518c4b955322340932d1913555ab00003b28e30f4a69c9b0ce9ea5b735e9 \
+    gomod://github.com/aws/aws-sdk-go-v2;version=v1.47.3;sha256sum=4aa8e34e3474deed9df61edcd8d7bae09ec46b941ab2ff5805960dcdcfcd5db4 \
+    gomod://github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream;version=v1.7.22;sha256sum=9838bb7dbc62b12d9501d3498cc4be519e7c20f1364a6ded627bacf1a4f61a2a \
+    gomod://github.com/aws/aws-sdk-go-v2/config;version=v1.33.9;sha256sum=8d05a0e25881b396f8e406207c0423098272c7a8b2be53af3d88a41d42d76747 \
+    gomod://github.com/aws/aws-sdk-go-v2/credentials;version=v1.20.9;sha256sum=4fffbed9c3b57fc3ad268cda6133c572f2d079c2da0a906fdd46ae06b0608c43 \
+    gomod://github.com/aws/aws-sdk-go-v2/feature/ec2/imds;version=v1.20.3;sha256sum=0e4cc47e1e3fa7f5f901f180a01c98c94c8e4d0d0a7012053f873e6f1eed2390 \
+    gomod://github.com/aws/aws-sdk-go-v2/feature/s3/transfermanager;version=v0.4.16;sha256sum=24b1db7f41e25e9f45e4b2e2973a62a240df34747696c31edab4d643b0306f4d \
+    gomod://github.com/aws/aws-sdk-go-v2/internal/configsources;version=v1.5.6;sha256sum=6649de0f595b31e30d039bf01a2f9c9880ed4c64dacfb148e21275d48d778343 \
+    gomod://github.com/aws/aws-sdk-go-v2/internal/endpoints/v2;version=v2.8.6;sha256sum=718ee2f8eeeae766f6850c8c00b3f248feddd79d8a51d7f1e93cb2d13dbb57b7 \
+    gomod://github.com/aws/aws-sdk-go-v2/internal/v4a;version=v1.5.6;sha256sum=32b153f6d725a3e9ccfec87ad1b79fe3d39db5749e9a53bc20654214ecb46053 \
+    gomod://github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding;version=v1.13.21;sha256sum=297f64a3671e46441e17b0e4e489ccf9d58057d123266944161738e8e52f6740 \
+    gomod://github.com/aws/aws-sdk-go-v2/service/internal/checksum;version=v1.11.7;sha256sum=56f6b390c267596845fc1955ce68487174ff7b4528ff5435b9d1a3188d135dff \
+    gomod://github.com/aws/aws-sdk-go-v2/service/internal/presigned-url;version=v1.14.6;sha256sum=16a518a3698a2eaff3788cea50fa31347e16811cbb8b8eaa60350d097c550901 \
+    gomod://github.com/aws/aws-sdk-go-v2/service/internal/s3shared;version=v1.20.6;sha256sum=22e58ddf4744df2353f0fa8d90eb2bb99e16f084a2fcee242a3d7962af85f71f \
+    gomod://github.com/aws/aws-sdk-go-v2/service/s3;version=v1.114.3;sha256sum=d80e9e310f21b27d0af761f4d63191e8124b1fc20006116bcc7f6445f13d41ed \
+    gomod://github.com/aws/aws-sdk-go-v2/service/secretsmanager;version=v1.50.4;sha256sum=f8f176c2dd1f558d9f283efb6ace6012c97fabe102f7d3a28c9442217621daaa \
+    gomod://github.com/aws/aws-sdk-go-v2/service/signin;version=v1.10.4;sha256sum=b5547650b2389db84e435d2f84cb43ceb53cfbbfcac3c29d7fe0673451e19c89 \
+    gomod://github.com/aws/aws-sdk-go-v2/service/sso;version=v1.38.4;sha256sum=5d43b1f76b9bbbe9dd209b5052796faf1a5e5a3d0af176a75d8248d397d89215 \
+    gomod://github.com/aws/aws-sdk-go-v2/service/ssooidc;version=v1.43.4;sha256sum=460b52896bc218d8a3ad32ca6055458d50303ba284953295fdbcba4f8947746e \
+    gomod://github.com/aws/aws-sdk-go-v2/service/sts;version=v1.51.4;sha256sum=24030bc57bdae661b027adb927507ae10f5261a9059a30f20f8554bac1d69e21 \
+    gomod://github.com/aws/smithy-go;version=v1.28.13;sha256sum=edd59e99d479594074708abb603d2b17f877c3328a8d43d50819555d383879d2 \
     gomod://github.com/bahlo/generic-list-go;version=v0.2.0;sha256sum=e773fa812176a62f1d27d7a1e7589683f5e5af2d36628fa6a5a522e59474c504 \
     gomod://github.com/beorn7/perks;version=v1.0.1;sha256sum=25bd9e2d94aca770e6dbc1f53725f84f6af4432f631d35dd2c46f96ef0512f1a \
-    gomod://github.com/bmatcuk/doublestar/v4;version=v4.10.4;sha256sum=59c0b96a9a10f87143896503513d985ef57524d31c8dfc45dcec921c4c9b5b5a \
-    gomod://github.com/bodgit/ntlmssp;version=v0.0.0-20240506230425-31973bb52d9b;sha256sum=36d9bbe10584618226603a16ea359ddc8b9e0e5e33b5a9afc6ba3c0a074fc745 \
-    gomod://github.com/bodgit/windows;version=v1.0.1;sha256sum=cbe5f1c687372fd463b19c05b2cfdd3cdcaad86baea38f83ebe580b26f19e956 \
+    gomod://github.com/bmatcuk/doublestar/v4;version=v4.10.7;sha256sum=5c60d29fe70cf818de936e47d383e3efd507631c3992bf8840e63e4c15b7776c \
     gomod://github.com/buger/jsonparser;version=v1.1.2;sha256sum=07495b55fbdae886bcc970b6f5d5073435b5980291dc92674c53ab31d1ad298f \
     gomod://github.com/cenkalti/backoff/v5;version=v5.0.3;sha256sum=58e4d9014277bc1c5c7ab64539137923964cc3920303a4f771d02a532939bedb \
     gomod://github.com/cespare/xxhash/v2;version=v2.3.0;sha256sum=145a26cdc7c49db566017b807c4989ee7f7ddeb569423e9cb99f995fac3621d3 \
@@ -72,7 +69,7 @@ SRC_URI += "\
     gomod://github.com/davecgh/go-spew;version=v1.1.2-0.20180830191138-d8f796af33cc;sha256sum=b4d0923b169b194f0016ec46f3df1ab0c68e27999743e43fe2de59ecb2484128 \
     gomod://github.com/denisbrodbeck/machineid;version=v1.0.1;sha256sum=7dc9917b05181a5f775bb73ef4031969bee6c2eb467b0b6a846ec52a033260da \
     gomod://github.com/distribution/reference;version=v0.6.0;sha256sum=08232852a7a908263599777daab50e4306bd877e2467df036206367496122bcc \
-    gomod://github.com/docker/cli;version=v29.9.3+incompatible;sha256sum=ecdee197c312b3dfb29d6de9c9c3a27d39bfd2dc2063b8d23dadecce76e92d79 \
+    gomod://github.com/docker/cli;version=v29.10.1+incompatible;sha256sum=a40e1c22ba86814f3ea560c8f92375962fc5e87bcde97b73f991eda81ae16131 \
     gomod://github.com/docker/docker-credential-helpers;version=v0.9.13;sha256sum=c58ba0828ac5699ac49e5934d3e304c95744ad1bb73cd4bff0f029635c1411c5 \
     gomod://github.com/docker/go-connections;version=v0.8.2;sha256sum=21a93233185080e27e212d819ccfecd98fa0b071b1de16eb64d6090bbfdcdb46 \
     gomod://github.com/docker/go-units;version=v0.5.0;sha256sum=039d53ebe64af1aefa0be94ce42c621a17a3052c58ad15e5b3f357529beeaff6 \
@@ -91,25 +88,25 @@ SRC_URI += "\
     gomod://github.com/go-git/go-git/v5;version=v5.19.3;sha256sum=7c4113f00a23f361a6e8b5063f981f09a981686e374271ab6dd5a613ee4fe763 \
     gomod://github.com/go-http-utils/headers;version=v0.0.0-20181008091004-fed159eddc2a;sha256sum=eb58bb3d3e1cddfee23c38e2c0b5d036d8e235286253a3ae381e4938d872f4cd \
     gomod://github.com/go-ini/ini;version=v1.67.0;sha256sum=d77fe1b537b2e6db4040bd518b4755979006d5af7e82ae035aa2bc5d40c0ff55 \
-    gomod://github.com/go-jose/go-jose/v4;version=v4.1.6;sha256sum=62506f3369fc124682356bbe8eb442f982422401dda99ace200694efc962da76 \
+    gomod://github.com/go-jose/go-jose/v4;version=v4.1.9;sha256sum=75f13f1140b91aba36857582c12b72292de849cddc7ae326eb70a055946e3810 \
     gomod://github.com/go-logr/logr;version=v1.4.4;sha256sum=3ab107c1d280ce798eaa744efd595982fa709d4023f3f38d24189827483c1710 \
     gomod://github.com/go-logr/stdr;version=v1.2.2;sha256sum=9dd6893bf700198485ae699640b49bc1efbc6c73b37cb5792a0476e1fd8f7fef \
-    gomod://github.com/go-openapi/jsonpointer;version=v1.0.0;sha256sum=403cc887595921a24880a173862ea95b7c46f0747725d7b75c31165e0647e157 \
-    gomod://github.com/go-openapi/jsonreference;version=v1.0.0;sha256sum=381714f9c672c76e573155e6e6fb38ab1ccceafba6163d672a52d4460a999f5b \
-    gomod://github.com/go-openapi/swag;version=v0.28.0;sha256sum=3d8ca6e12ec2e0ca5e14be6f2688cfb3005878b799d42fbe3828e293d375dd5b \
-    gomod://github.com/go-openapi/swag/cmdutils;version=v0.28.0;sha256sum=ec8d7c8093e697ab5aa09eb1c7644bc02f9bb48d2cd00278a1c851001c6f82c4 \
-    gomod://github.com/go-openapi/swag/conv;version=v0.28.0;sha256sum=0869a899afe4cdc64843f06a45cc9fe4feddb47be187e223730ffe4b57de854b \
-    gomod://github.com/go-openapi/swag/fileutils;version=v0.28.0;sha256sum=282c501d0d2f2539c5ea0ae18fcd0b3b544d958b91b483404426717610ffcacb \
-    gomod://github.com/go-openapi/swag/jsonutils;version=v0.28.0;sha256sum=9ec1021cfa869bcf862ec8a36b166c46ebbb47f736e2bb8fa2a6685b83170e34 \
-    gomod://github.com/go-openapi/swag/loading;version=v0.28.0;sha256sum=63c459ca5289190b2a231c05aff1d22710bab0f50c33a49fe5f0c6cb218612a0 \
-    gomod://github.com/go-openapi/swag/mangling;version=v0.28.0;sha256sum=2d16f070918e2fd8714aaf356dfb9984e84daf7643689a8e25cc58d5ded54b70 \
-    gomod://github.com/go-openapi/swag/netutils;version=v0.28.0;sha256sum=d7363cce443a04264c352c76d34d89d0993e7e299319b25c00854d7ab865672a \
-    gomod://github.com/go-openapi/swag/pools;version=v0.28.0;sha256sum=623705ee11fe884b4a998ca0e8305c4da03ada2f43c3b4c41e1f84486e627049 \
-    gomod://github.com/go-openapi/swag/stringutils;version=v0.28.0;sha256sum=e15348c48de427f551dc69583eb088a72510c257cf976f6ab382601ec602ab6c \
-    gomod://github.com/go-openapi/swag/typeutils;version=v0.28.0;sha256sum=9256dec49a60a1efca39e0486107c7d86d15f7c52c962cfb9a04a720023e3e0d \
-    gomod://github.com/go-openapi/swag/yamlutils;version=v0.28.0;sha256sum=66bffa6d57cfc00135695b8d873f08d11c6017f472aa00b777dd168b3ecec2c3 \
+    gomod://github.com/go-openapi/jsonpointer;version=v1.0.1;sha256sum=2a65a7a48df16e1b477b11050552d6a32c2bedf8d10e2819be4a42b3fa3a77e9 \
+    gomod://github.com/go-openapi/jsonreference;version=v1.0.1;sha256sum=dc2be0608d3cf77b585d4f531279a3c9bb63b1a28c8fcf61b9eb6706ab1e93e1 \
+    gomod://github.com/go-openapi/swag;version=v0.29.2;sha256sum=7eb932c6e8d2c65399cb0ce05ac07ed6890e8be8f89f0e14c3633c13b9e6b5c1 \
+    gomod://github.com/go-openapi/swag/cmdutils;version=v0.29.2;sha256sum=9d3718108fe466f6939a02798e77610850bd3972b26bb4be767277b80a74491a \
+    gomod://github.com/go-openapi/swag/conv;version=v0.29.2;sha256sum=40f074336f5332566d1e591fef0213e1f5b66a056c529f23a742f00c48e9a98b \
+    gomod://github.com/go-openapi/swag/fileutils;version=v0.29.2;sha256sum=0df6e2bf0df5203870aefb951288b75edae2982c5ce7c74847e3f4ecfbe288b2 \
+    gomod://github.com/go-openapi/swag/jsonutils;version=v0.29.2;sha256sum=9501519560dd16e45329d8347494818cfaabae577a12a465a15a97690b870429 \
+    gomod://github.com/go-openapi/swag/loading;version=v0.29.2;sha256sum=cda07b9e0b9a53015118fac77ca11c733bac26e7bbb3b89089cef24f1e3c5271 \
+    gomod://github.com/go-openapi/swag/mangling;version=v0.29.2;sha256sum=ac4e040b22930aec1a70d099192a6fbbf68c9c7b624d50ab8f6faf08fb8859b8 \
+    gomod://github.com/go-openapi/swag/netutils;version=v0.29.2;sha256sum=e5cfc45406c88b20b54481afd011685bb2419a74ed7032348f9fea15d034e3bd \
+    gomod://github.com/go-openapi/swag/pools;version=v0.29.2;sha256sum=896d9fd8b6d08753fcadd1f6f3e064068c8a5c0d7a9af58d4ecdbdfbf07afa0c \
+    gomod://github.com/go-openapi/swag/stringutils;version=v0.29.2;sha256sum=f48ab90eedafb4059e96fcb9bb63c9bf47b6a7a03f2c191dcf9d5698e2c9700e \
+    gomod://github.com/go-openapi/swag/typeutils;version=v0.29.2;sha256sum=3029ba8a7894271a67db1bb24ebfb8e4945b960234167f0fa9c2fcd3fb13ac8d \
+    gomod://github.com/go-openapi/swag/yamlutils;version=v0.29.2;sha256sum=d2dd896648b99f6bd5c09e95c15002da7cedc36339cd53875e8ff1f70429109c \
     gomod://github.com/go-viper/mapstructure/v2;version=v2.5.0;sha256sum=326f8e00f648af4ae8e6e18c606325e4206a92d6ed42f486dc2f4da8e1897547 \
-    gomod://github.com/goccy/go-json;version=v0.10.6;sha256sum=2296e77cc44facf3596ddd7a5866578a8450b59ad1583cbb70bfbfa77fe0dadc \
+    gomod://github.com/goccy/go-json;version=v0.11.2;sha256sum=74950d7475e8a68137688472f468bf7756cbd0a171f47a4ce4dba88fe57e60e2 \
     gomod://github.com/gofrs/uuid;version=v4.4.0+incompatible;sha256sum=5679a06ff2120efb43764a2d1389baf32c8971c0e664741c4d184299c76ebd3d \
     gomod://github.com/golang/groupcache;version=v0.0.0-20241129210726-2c02b8208cf8;sha256sum=163367355442a630b12b0b452892cd98e99fcfdf7e40b68d358be73479cc1c23 \
     gomod://github.com/golang/protobuf;version=v1.5.4;sha256sum=9a2f43d3eac8ceda506ebbeb4f229254b87235ce90346692a0e233614182190b \
@@ -121,11 +118,11 @@ SRC_URI += "\
     gomod://github.com/google/safearchive;version=v0.0.0-20241025131057-f7ce9d7b6f9c;sha256sum=84cf247141aca5773f966bcf79ce01a647f3446847898dda3e55a46974d3ff55 \
     gomod://github.com/google/uuid;version=v1.6.0;sha256sum=d0f02f377217f42702e259684e06441edbf5140dddcc34ba9bea56038b38a6ed \
     gomod://github.com/google/wire;version=v0.7.0;sha256sum=52caf8484835c9b71dba76963606ea4b801b6837422c3080f45a9e5f69b0f25d \
-    gomod://github.com/googleapis/enterprise-certificate-proxy;version=v0.3.23;sha256sum=32ff02358b87b237ed6eb6edb7e76aa6b1ade05fbd3c6cd88426323ea72a23a6 \
+    gomod://github.com/googleapis/enterprise-certificate-proxy;version=v0.3.25;sha256sum=cce26ccf3612d6e094b807443618f628736df8aea0aa93db46c4abc34da7c470 \
     gomod://github.com/googleapis/gax-go/v2;version=v2.27.0;sha256sum=aaa3967d42c6b5b6033eb004f5520352230ab6f71b9636545be284795538d0fc \
     gomod://github.com/gorhill/cronexpr;version=v0.0.0-20180427100037-88b0669f7d75;sha256sum=742d8957d3f9fe773150fb3164868a755b2af5b705b38c72c45ca5386715c617 \
     gomod://github.com/gorilla/websocket;version=v1.5.4-0.20250319132907-e064f32e3674;sha256sum=81809e9741b37f386c8d28c9c6a23511f4a2465fd024a690a4c44a439e32e832 \
-    gomod://github.com/grpc-ecosystem/grpc-gateway/v2;version=v2.30.0;sha256sum=e76534d0b9df3124c4d3c20378789db52bf700a5d8c4d8db7beeef49bf372980 \
+    gomod://github.com/grpc-ecosystem/grpc-gateway/v2;version=v2.31.0;sha256sum=34488f78fe9ad92484898964e914bbd8394a08d949a105c00a7f987aabeea088 \
     gomod://github.com/hashicorp/errwrap;version=v1.1.0;sha256sum=209ae99bc039443e28e4d6bb66517d1756d9468b7578d31f1b63a28103d8e18c \
     gomod://github.com/hashicorp/go-cleanhttp;version=v0.5.2;sha256sum=e9f3dcfcb33172ba499b4f8e888169252d7f1e072082182124a6e2053523f7df \
     gomod://github.com/hashicorp/go-hclog;version=v1.6.3;sha256sum=ebab3136e5327ad17606485f633c2d033c61eadb843b2f3629b6d65d6fbb1400 \
@@ -155,12 +152,12 @@ SRC_URI += "\
     gomod://github.com/json-iterator/go;version=v1.1.12;sha256sum=d001ea57081afd0e378467c8f4a9b6a51259996bb8bb763f78107eaf12f99501 \
     gomod://github.com/kardianos/service;version=v1.2.4;sha256sum=668913cfca77d5ff0d8ec9006466f324365a19fe8e8fb870abe11bcfec681127 \
     gomod://github.com/kevinburke/ssh_config;version=v1.6.0;sha256sum=cb3e2a23c10382dac238ea51ed1162c75cb7e986532d1ce92a2051469ca24e44 \
-    gomod://github.com/klauspost/compress;version=v1.20.4;sha256sum=680860caaacbb74f2010f32e4eb81f14cdc597e8a4633c7316946ab7cca5895a \
+    gomod://github.com/klauspost/compress;version=v1.20.5;sha256sum=2cb95c464f1c1522b3299759fe0dca47470451b0563274235f5910e5c8867847 \
     gomod://github.com/klauspost/crc32;version=v1.3.0;sha256sum=95e490929338e405a34537bc66dcb286d196055c4cb34cb526fbe5aef8d7a847 \
     gomod://github.com/klauspost/pgzip;version=v1.3.0;sha256sum=e443bc66e64394fdd9f64b55d33e58f1571733150b05c295e83203485b8a2040 \
     gomod://github.com/kylelemons/godebug;version=v1.1.0;sha256sum=dbbd0ce8c2f4932bb03704d73026b21af12bd68d5b8f4798dbf10a487a2b6d13 \
     gomod://github.com/masterzen/simplexml;version=v0.0.0-20190410153822-31eea3082786;sha256sum=a9e4548a5c7e098c89273c470e4e9d18cb0beb530629f2e512f6f105fd9cbc88 \
-    gomod://github.com/masterzen/winrm;version=v0.0.0-20260407182533-5570be7f80cf;sha256sum=56e24c2c7e5ce02d47e13de9dddb510a04a49c4992991954b29dd83f41efb910 \
+    gomod://github.com/masterzen/winrm;version=v0.0.0-20261004123143-57b335310d59;sha256sum=ca78d11d237f916fdab77c5f1586a462e25e175c34f12479b8315de541af0a1e \
     gomod://github.com/mattn/go-colorable;version=v0.1.15;sha256sum=221144f51cc5eeda0a72bd7b5832181b94240c1d760bde0b3428895e63e63339 \
     gomod://github.com/mattn/go-isatty;version=v0.0.24;sha256sum=4fcffec0bae0ad4af7bf96e2497a817d85de64af19ffe31d82bda362148234b8 \
     gomod://github.com/minio/crc64nvme;version=v1.1.1;sha256sum=276041e361bdd81dc28d03e3de9f7c80f784c616f0a7fa94fa34855fe2d0aa88 \
@@ -168,8 +165,8 @@ SRC_URI += "\
     gomod://github.com/minio/minio-go/v7;version=v7.0.98;sha256sum=c28ace421499605d9863ca44faef1b2b1ac2af0a6ca7ef68751e767eb9c21085 \
     gomod://github.com/mitchellh/mapstructure;version=v1.5.0;sha256sum=118d5b2cb65c50dba967fb6d708f450a9caf93f321f8fc99080675b2ee374199 \
     gomod://github.com/moby/docker-image-spec;version=v1.3.1;sha256sum=e3fe212be410465c0cae032baa7e2c7282b9bb878f081f00549333edc260c306 \
-    gomod://github.com/moby/moby/api;version=v1.56.1;sha256sum=de5d5f59f04bd5a3b531b85d99e25bdb81acc45c68ee23febcba2b93aef2af05 \
-    gomod://github.com/moby/moby/client;version=v0.6.2;sha256sum=47dcb0c5f386072be63eebd9d3a9ccb6977aab952edef42034bb79d7c9aeda69 \
+    gomod://github.com/moby/moby/api;version=v1.57.0;sha256sum=3b7d669f0c43c252cb9c0d368e620faf863055a21b37a8c79ec8c03d88193653 \
+    gomod://github.com/moby/moby/client;version=v0.6.3;sha256sum=f77c3eb3b7808b851bb43859c3789b55f6a756fc850fcd368324379a171e0c80 \
     gomod://github.com/moby/spdystream;version=v0.5.1;sha256sum=f4cdb9929a3327708b04dbbb4b6f15e1a21b7919e5c59e5b18bc049bb033d688 \
     gomod://github.com/moby/term;version=v0.5.2;sha256sum=f8d6e5c53992c640512ee45a9b6147a765bebe3d8d50e3bfe1e4ec3e052cd688 \
     gomod://github.com/modern-go/concurrent;version=v0.0.0-20180306012644-bacd9c7ef1dd;sha256sum=91ef49599bec459869d94ff3dec128871ab66bd2dfa61041f1e1169f9b4a8073 \
@@ -179,18 +176,18 @@ SRC_URI += "\
     gomod://github.com/openbao/openbao/api/v2;version=v2.7.1;sha256sum=5ad9193f2da1e5b56e3bdabb4014bb06fe02d0933f4e2d38886747337665e677 \
     gomod://github.com/opencontainers/go-digest;version=v1.0.0;sha256sum=615efb31ff6cd71035b8aa38c3659d8b4da46f3cd92ac807cb50449adfe37c86 \
     gomod://github.com/opencontainers/image-spec;version=v1.1.1;sha256sum=3a32eeb459719172947c20be78b5b7293c6ea84f4039184e846f6b676bc19574 \
-    gomod://github.com/pandatix/go-abnf;version=v0.5.3;sha256sum=968d63c6b09f8ca9f122899275ec8e0a63a544b6db24de9cbad0963545f48bd6 \
+    gomod://github.com/pandatix/go-abnf;version=v0.5.5;sha256sum=66f3e5a08438d897f3ffe1caec5b57888dc51736370473ddd896dfe809ccf192 \
     gomod://github.com/pb33f/ordered-map/v2;version=v2.3.1;sha256sum=e26988bbdd9a012455ee6a57310a223746ed3187d019be486fdc9fa5e30b03d3 \
     gomod://github.com/pbnjay/memory;version=v0.0.0-20210728143218-7b4eea64cf58;sha256sum=5caf461e903c1060392e03a59eb84eb08c4a0976d0cc2d751fa9715cc6fc03bd \
     gomod://github.com/philhofer/fwd;version=v1.2.0;sha256sum=de507513c5985cd0eebc0eccd6b4955da5e2a31814323775b886f29cf9971e98 \
-    gomod://github.com/pierrec/lz4/v4;version=v4.1.28;sha256sum=fce878a0449ddb0d348893efd408aeaa9524d8103d13f092ebc97405c01ea5ee \
+    gomod://github.com/pierrec/lz4/v4;version=v4.1.33;sha256sum=b848476e729bbdf587a80940fa84b45680a63052e6c021201baa38ee61275686 \
     gomod://github.com/pjbgf/sha1cd;version=v0.7.0;sha256sum=5d641862b1f2ba4f19d99089a973663378dc446b1b42d6d381c5be8300fe5bd6 \
     gomod://github.com/pkg/browser;version=v0.0.0-20240102092130-5ac0b6a4141c;sha256sum=8524ae36d809564d1f218978593b5c565cf3ee8dccd035d66b336ad0c56e60d1 \
     gomod://github.com/pmezard/go-difflib;version=v1.0.1-0.20181226105442-5d4384ee4fb2;sha256sum=24ff45e356f638a53bd0c89fff961fbeaecfdb0dc5e482ceed0a2230e0e5f3b7 \
-    gomod://github.com/prometheus/client_golang;version=v1.24.1;sha256sum=90b627e392d9936cf410ed23066d6198fecc11130bbab2e17dda627da3a86fc3 \
+    gomod://github.com/prometheus/client_golang;version=v1.25.0;sha256sum=677986b15218e6e5f740fd0801a6024726e71bf909ca1a504417eae281df4519 \
     gomod://github.com/prometheus/client_model;version=v0.6.3;sha256sum=92f5d9a39b75bdc3f6733563934438148a3c3661420a8f742fea8cbf40d39abe \
-    gomod://github.com/prometheus/common;version=v0.73.1;sha256sum=b79c15d63713ee908d44050ab9cb0ec33cf72162925ed6a9971f1bc8cb7571e9 \
-    gomod://github.com/prometheus/procfs;version=v0.22.0;sha256sum=e13d43da4a9773cecdfa8b86e745bbd8efda07b005402c673a1e882b6dbb6804 \
+    gomod://github.com/prometheus/common;version=v0.74.0;sha256sum=54dca5cb458714e856dbfae947ff5b01d56704d53cfa93e17ff4cc699edd55f1 \
+    gomod://github.com/prometheus/procfs;version=v0.23.0;sha256sum=324b25b3ba7f7c759c4099029912054fa52e3a922d832b18888ed425454d11d0 \
     gomod://github.com/rs/xid;version=v1.6.0;sha256sum=395b1caa8a7e835e4721291e629dac4f6608db3918d6fe1eb2ed5e7561b62eb2 \
     gomod://github.com/russross/blackfriday/v2;version=v2.1.0;sha256sum=7852750d58a053ce38b01f2c203208817564f552ebf371b2b630081d7004c6ae \
     gomod://github.com/ryanuber/go-glob;version=v1.0.0;sha256sum=2084f36ead38a505489fdb46329502fb627f568224dcc22ef11ec173b61fc2cf \
@@ -203,10 +200,9 @@ SRC_URI += "\
     gomod://github.com/sirupsen/logrus;version=v1.10.2;sha256sum=73a40737da86682dd536ec2c87dff0f589eeeed81873362b08ed009818747b52 \
     gomod://github.com/skeema/knownhosts;version=v1.3.3;sha256sum=8ac36cdf4af4402fedb6f8ded07c517c90441d48d50fb7b345dda2fe0f384a3f \
     gomod://github.com/spf13/pflag;version=v1.0.10;sha256sum=a246b8c9d3daa87d6c634cdfee1bdf7fa53d5817eeef4fa0c6da43edd12de4ca \
-    gomod://github.com/spiffe/go-spiffe/v2;version=v2.8.1;sha256sum=df34d070c935ee4e5fa9f66ea5d82eaeb28f130be69b87805bf5a4ce6e2763ce \
+    gomod://github.com/spiffe/go-spiffe/v2;version=v2.9.0;sha256sum=ab0cd28d8ab340ee644e2608eebe7392a40d8196a4cf1b7676a2b66fb7d3f56c \
     gomod://github.com/stretchr/objx;version=v0.5.3;sha256sum=cdc804051b06efceea75ee9b0b6349d2f92f17cd46c6193c4a8dfb0f51465a44 \
     gomod://github.com/stretchr/testify;version=v1.12.1;sha256sum=6874ed1c4b0b7e9feb27989b16c179b36590020633436ae260cefc5f5565589f \
-    gomod://github.com/tidwall/transform;version=v0.0.0-20201103190739-32f242e2dbde;sha256sum=758af54a3740601ce590b2235ac85447c7576112d8273003527f304a75ceb652 \
     gomod://github.com/tinylib/msgp;version=v1.6.1;sha256sum=6449d5f7de7c416c55ed08e7a4acfcb67e071ec1182e095ad81025e51431f142 \
     gomod://github.com/urfave/cli;version=v1.22.17;sha256sum=eb2629ff4d93a527036f0ebb57cf67caa10e97fdd9181740f8877936528bf6a9 \
     gomod://github.com/x448/float16;version=v0.8.4;sha256sum=73b24a41037ea999ab66851e3798a0973dbb1f214925915b01f0820f7b2f1500 \
@@ -214,64 +210,64 @@ SRC_URI += "\
     gomod://github.com/zeebo/xxh3;version=v1.1.0;sha256sum=0cd36657902317f81f3d31b217ebaca6f98dfb665f1af611d1db0904a689bcd1 \
     gomod://gitlab.com/ajwalker/phrasestream;version=v0.0.0-20250306164532-3b0af7cb1452;sha256sum=1e9ab41068b0b516a4e4e90593a67b5788f8ced3fefcc5255623c46d177302f0 \
     gomod://gitlab.com/functions/docker/auth;version=v0.0.1;sha256sum=494d58017cbb6601d8cbe4d2c6086b68d17c9858fcdefba9df2881a6cf5b24ef \
-    gomod://gitlab.com/gitlab-org/fleeting/fleeting;version=v0.0.0-20260923033724-d721fe1a7bb8;sha256sum=6d3a2b573c476842d42e2340765fb064c784fdbc120a096f682500cc8b447ec5 \
-    gomod://gitlab.com/gitlab-org/fleeting/fleeting/metrics/prometheus;version=v0.0.0-20260915191451-6ed75a33d303;sha256sum=c0e9b4dbd5382d71ea0abbf950172a833947b46e1f5e731c3096fa904fbd4310 \
-    gomod://gitlab.com/gitlab-org/fleeting/fleeting-artifact;version=v0.0.0-20261028004323-4b6f2931bc9b;sha256sum=ef311c1c2bae8cc09eafa1bd7f30a9c6ba853526a92f9069164e51fa42879aa4 \
+    gomod://gitlab.com/gitlab-org/fleeting/fleeting;version=v0.0.0-20261126170042-cf3e52fa289d;sha256sum=c3e1abccbd93c911f6afc3f0c5f16bd8935d7aab98846cdf0748de661362e944 \
+    gomod://gitlab.com/gitlab-org/fleeting/fleeting/metrics/prometheus;version=v0.0.0-20261126170042-cf3e52fa289d;sha256sum=2e2b5091d6853c53a5b84ca1aa94615ddb6171e1606c44acac24c2e5b03971c1 \
+    gomod://gitlab.com/gitlab-org/fleeting/fleeting-artifact;version=v0.0.0-20261202062547-64b660b2eb34;sha256sum=ac328f2831ef6cb1ede3a827dc767f7b544fc9756eca8191e2a7943577bb24f8 \
     gomod://gitlab.com/gitlab-org/fleeting/nesting;version=v0.5.0;sha256sum=0f5c4b7f4a31ca4143e60752f0622b2be8b029c703cf02b0e03d799c0d5325ab \
-    gomod://gitlab.com/gitlab-org/fleeting/taskscaler;version=v0.0.0-20261116081059-638bed0913f1;sha256sum=e44c18fd943efd647f542dfc1b7a19067f4ae96e96c23e16485a0c5fdfb98f44 \
+    gomod://gitlab.com/gitlab-org/fleeting/taskscaler;version=v0.0.0-20261130163355-9038aee76839;sha256sum=91c505077a3318dae6e8e4fb950adfcf8fab5134691e1a5fef57d9afbc31ec27 \
     gomod://gitlab.com/gitlab-org/fleeting/taskscaler/metrics/prometheus;version=v0.0.0-20260908152840-1f87885729aa;sha256sum=3e7fd33788f85dafe6271b8a3ed5736e6ab807295643536031de723a611cdbe1 \
     gomod://gitlab.com/gitlab-org/gitlab-terminal;version=v0.0.0-20230425165333-62e9b619707c;sha256sum=4f0a7b5390ac014a65cbe46cc38eab764f859d6feff9436c7c1141bc8b61eb6e \
     gomod://gitlab.com/gitlab-org/golang-cli-helpers;version=v0.0.0-20220124161940-198f30295e7e;sha256sum=5eaec7129d9c393cb5a92a829f9c92845caac3d007b247affcff20cef61a391c \
-    gomod://gitlab.com/gitlab-org/labkit/v2;version=v2.29.2;sha256sum=35b33a1746976595ae4d12c8ed4289ab41fed67934a267019113f9176ad9cb95 \
+    gomod://gitlab.com/gitlab-org/labkit/v2;version=v2.86.1;sha256sum=f45b6fb98dfa50ec998d0d317a02f32c627b698f92f484bb03acdbc6b48732fc \
     gomod://gitlab.com/gitlab-org/moa;version=v0.0.0-20261124123806-cbe3727a5e2c;sha256sum=c70fb16d9022dc9073574556ec7f07a2785935d126251c207734a6f9822253f1 \
     gomod://gitlab.com/gitlab-org/step-runner;version=v0.46.0;sha256sum=2001109f803ed3464f86a317fd6a94b3a10fb36e92da39986c04f386d69bf99e \
     gomod://go.mozilla.org/pkcs7;version=v0.10.0;sha256sum=8a071af6aeaec60d6fdccd1dd34feba40fedf14451ad037ada9485daac1545eb \
     gomod://go.opentelemetry.io/auto/sdk;version=v1.2.1;sha256sum=a08a16fc0a7041cdb875f47a260a56000632212c85f65a302a043c76380c8335 \
-    gomod://go.opentelemetry.io/contrib/detectors/gcp;version=v1.45.0;sha256sum=73a93ddfe872b4494c23f6c991e44b949c3b4d898026641199ade1ea844a73bb \
-    gomod://go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc;version=v0.70.0;sha256sum=1b08656cffb46ef01a18c225e2643b575c6d83ad80faffeb4c16d1affd8157e6 \
-    gomod://go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp;version=v0.70.0;sha256sum=5afae012c182ed95c9068c4b4de772677fbfecb9fbe41605046f907abba8bc92 \
+    gomod://go.opentelemetry.io/contrib/detectors/gcp;version=v1.47.0;sha256sum=b40cf004d028fa22880b20770481bec897d6d390d383daef8576e077bbea6a0a \
+    gomod://go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc;version=v0.72.0;sha256sum=4a714fcf1be92ca6233ec6a719e2565f43ec6960fedbdb1195cb7cd112f1ca28 \
+    gomod://go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp;version=v0.72.0;sha256sum=e9e9f34bc563d5114bc6c2760cf2b3d15ae82b0bbd635cd534ae3ccce2ac3300 \
     gomod://go.opentelemetry.io/otel;version=v1.47.0;sha256sum=275ce19c11b3f26830a4b3d884e6a59f3e4ef51e519ef3fc3bcbcc5e71f9b37d \
     gomod://go.opentelemetry.io/otel/exporters/otlp/otlptrace;version=v1.47.0;sha256sum=a6a41ac372755156c3ba546b861f887052b9ea781d9fc6233e4db5d52a47d1bd \
-    gomod://go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc;version=v1.46.0;sha256sum=dc5ff4f8efd9bb09577b3a9fbf1d13a50d72692618a4b6202d0274f568f0e441 \
-    gomod://go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp;version=v1.46.0;sha256sum=f87ca4401bb735a8f70c279e9fa07977d795f49c95d2d7518488614732d5ef55 \
+    gomod://go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc;version=v1.47.0;sha256sum=0407ee999c6c4c1af03a6806d781f4eb85d893ceb2633f7f0da1f318605c2002 \
+    gomod://go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp;version=v1.47.0;sha256sum=d60b7685919afb99a609954b98334203369eb6a9d2d5495262518401dd0fa665 \
     gomod://go.opentelemetry.io/otel/log;version=v1.47.0;sha256sum=6f99ff1e779241c778d62872f651ea7bafce80246b5cfac321aa133f196ad811 \
     gomod://go.opentelemetry.io/otel/metric;version=v1.47.0;sha256sum=cfa35ad1f540114d39a381cf8773ba7d2aab47f0fa42040d409e86dee9ab27f6 \
     gomod://go.opentelemetry.io/otel/sdk;version=v1.47.0;sha256sum=c01b323e4173c1700ee0352533bdc26816d1e4fa33fb15a0c24b35f9978c4918 \
     gomod://go.opentelemetry.io/otel/sdk/metric;version=v1.47.0;sha256sum=0d63b5fa4f373296a54137ed76e74dfc0b267bb5e579f313d1e76eb1bd919c37 \
     gomod://go.opentelemetry.io/otel/trace;version=v1.47.0;sha256sum=dfffa6cb848954b5d3413007b6553ad3e508a9fc992a81ab4bd9026c236229be \
-    gomod://go.opentelemetry.io/proto/otlp;version=v1.11.0;sha256sum=790b98d472e7095511fa7feddd04e1d85bd844226e03ba482bd4105ef2217e09 \
-    gomod://go.yaml.in/yaml/v2;version=v2.4.4;sha256sum=1b98a6a498cf255c5f2982d32c74633bc7969770957e98103ac1e14345aa4576 \
+    gomod://go.opentelemetry.io/proto/otlp;version=v1.11.1;sha256sum=f2b50e90c541d3cdf4714b359989c3618038c999e35301dd0fad8a6153f1a30d \
+    gomod://go.yaml.in/yaml/v2;version=v2.4.5;sha256sum=8256b49ab7288808bffa9da47ca7508ec4b0fa63b349433d6bcb471e7193e660 \
     gomod://go.yaml.in/yaml/v3;version=v3.0.6;sha256sum=5ec6b154ced05b5fe8b15aef1287d647a70c9a53f43aa14e42d2bb5aee6cffac \
     gomod://go.yaml.in/yaml/v4;version=v4.0.0;sha256sum=06fd129dc0c517aacd9d50d1dfafa2b9aea04017959786aa77edf3a21d00cb00 \
-    gomod://gocloud.dev;version=v0.46.0;sha256sum=9cd700d84480f33cc6b3ea240163a7635a0bc53732d6e39b758dbd2c8b494d49 \
-    gomod://golang.org/x/crypto;version=v0.58.1-0.20261009181718-2f1f834330b2;sha256sum=62a5986cbd861e8f9e2e50ac18b95d5adefdc650178eb0cd5c59dd5c9c41b462 \
-    gomod://golang.org/x/exp;version=v0.0.0-20260813180055-c1d0aacb2297;sha256sum=560fccf306507f7fae3e6bee628dfdba8a806c7707cd0f3a3f28e8a2034ca20d \
+    gomod://gocloud.dev;version=v0.49.0;sha256sum=8952a274d61db7823c366fef60f4f74c5ad865596407d61416284f1801831980 \
+    gomod://golang.org/x/crypto;version=v0.59.0;sha256sum=b5cff645013a39d6b3348dce3c53eb452de71309f9a6831c5b12b3f8d6caf1d2 \
+    gomod://golang.org/x/exp;version=v0.0.0-20261014143641-f0251eb4aa3e;sha256sum=59f56c3ee46a87131794a9ccd90d9f6430702377e76bdeed0b5a726ab0dce59e \
     gomod://golang.org/x/mod;version=v0.43.0;sha256sum=11b3093d75f4fccd371a6f87f8739eb61671b293ad1e8fa1f33ba5d9206fb717 \
-    gomod://golang.org/x/net;version=v0.62.0;sha256sum=50e869800f4921e910eb6550369f937c7187d130a7f7f78a26ef9b589a7071a6 \
-    gomod://golang.org/x/oauth2;version=v0.37.0;sha256sum=82b0472ff31d57867bfb95e28c2906acd54764949a215b6a01bda40f4ae4c3bd \
+    gomod://golang.org/x/net;version=v0.63.0;sha256sum=e155ed7fbcd5c8b799daca68c0a7bdf31eb793bda052eda207d1faf25863fffc \
+    gomod://golang.org/x/oauth2;version=v0.38.0;sha256sum=d5a749d3b9bc1ccaaa21642643771f3164f2f56b0fa024b4fa2fce1ddfa28c90 \
     gomod://golang.org/x/sync;version=v0.25.0;sha256sum=c27da17d7e217dec0c2f8c715e5ce2b92815fa76fc08da13c41a73dd6a67dfe0 \
     gomod://golang.org/x/sys;version=v0.50.0;sha256sum=b115e8a144a7c9d1df3ffb8af20b283e162844b5b624a97ee342955cca69b9e6 \
     gomod://golang.org/x/term;version=v0.48.0;sha256sum=3f6dfe1b6031005d556ad54027c191636299aa4496fd631d1b1dcd23ada8bec7 \
     gomod://golang.org/x/text;version=v0.44.0;sha256sum=e51c60a7d121a493048b1638023983ce183bd5d70df1db495423ce1415663202 \
     gomod://golang.org/x/time;version=v0.16.0;sha256sum=ac27777be8088859ba3b1bea3648064dc95ff8bac3023b1b059d1ab126dc729e \
     gomod://golang.org/x/xerrors;version=v0.0.0-20240903120638-7835f813f4da;sha256sum=07ee9f680118861ee732ce0df4553b834383b87e0519fb9a0990c51d7abd6885 \
-    gomod://google.golang.org/api;version=v0.307.0;sha256sum=f9016d16ff7426ad9c145e7bffcd456c2d7a70e75fb3d23fe56528e3de3a3973 \
-    gomod://google.golang.org/genproto;version=v0.0.0-20261012220534-4341edf3f941;sha256sum=f62a50ea7791768298f4e811acdbd05fe267a9b9ed1c7c4d57aa0f029c047db4 \
-    gomod://google.golang.org/genproto/googleapis/api;version=v0.0.0-20261012220534-4341edf3f941;sha256sum=0167b14fa3bb74f04f9e477569082e3879c11dc193e3e9a62042d59ac996c3bc \
-    gomod://google.golang.org/genproto/googleapis/rpc;version=v0.0.0-20261026165753-2ffab32bce7e;sha256sum=4d5f5316df74b0e82b5ac823add5a664adac8c429d49b13dbac51508ffeb7371 \
+    gomod://google.golang.org/api;version=v0.317.0;sha256sum=6c2c881d494d4e6f26ae2bdfb63beb9fe735051ddabd008b0459c9ce479bfd97 \
+    gomod://google.golang.org/genproto;version=v0.0.0-20261019180522-ce908d29299b;sha256sum=9eb80405a9481cb3ff706ed88848f1d956c2567cc0911f687a7e16df8e977fc3 \
+    gomod://google.golang.org/genproto/googleapis/api;version=v0.0.0-20261118221215-c8830f628b3f;sha256sum=2aa139319ba7673c79c92edfeefaec044f43863a6faf0ebba7ed8e01e9a806d4 \
+    gomod://google.golang.org/genproto/googleapis/rpc;version=v0.0.0-20261118221215-c8830f628b3f;sha256sum=1b18694afce44cc916d447c506ece27d97ec9e92db8c2860a88fc0d1576ba794 \
     gomod://google.golang.org/grpc;version=v1.85.0;sha256sum=bd1ce651075f55e5bad492f9e1ee7cc013f1b96770981556d2a9cb5ee2c31e1e \
     gomod://google.golang.org/protobuf;version=v1.36.12;sha256sum=68f8a3174aff42950fd9bd02c11b45c6986eb8060508d124d1c3dd6bf86b9be6 \
     gomod://gopkg.in/evanphx/json-patch.v4;version=v4.13.0;sha256sum=de94747c5023a2c83909845c76acc6b4bfe28b44994207394b5e057f3085625a \
     gomod://gopkg.in/inf.v0;version=v0.9.1;sha256sum=08abac18c95cc43b725d4925f63309398d618beab68b4669659b61255e5374a0 \
     gomod://gopkg.in/warnings.v0;version=v0.1.2;sha256sum=c412b1f704c1e8ba59b6cfdb1072f8be847c03f77d6507c692913d6d9454e51c \
-    gomod://k8s.io/api;version=v0.37.2;sha256sum=0ed015a8674e49bb21626ef5d9b465e047b9ad29bbd8e27f3d932bb0161a9fbd \
-    gomod://k8s.io/apimachinery;version=v0.37.2;sha256sum=3d50f66b5a226c5c079af9eb49c4bfd94566ccfd728a32658c438f6df1c7bba5 \
-    gomod://k8s.io/client-go;version=v0.37.2;sha256sum=00cb5490cbc296aee416dd6d9c8f5c8ffeeb8cbb5ff3c838f90559bdc8b31ac7 \
+    gomod://k8s.io/api;version=v0.37.3;sha256sum=436d645faa87d58cd4193321d58ca017f27cac350699bb54e3bf0d5c903d07be \
+    gomod://k8s.io/apimachinery;version=v0.37.3;sha256sum=1ff3ee0655fd22cda01580e34ee750a5a9352a2f3c2c3697510f04f73884edd0 \
+    gomod://k8s.io/client-go;version=v0.37.3;sha256sum=29fbe92ee72cd21ccbccc93c1d55091bcac7110884b71b795442758466076ff7 \
     gomod://k8s.io/klog/v2;version=v2.140.0;sha256sum=46fab8686139b04c42f1b44e84c5a162667fbf22628216d5061d95206625a886 \
     gomod://k8s.io/kube-openapi;version=v0.0.0-20260721132016-d427ff9ee9ad;sha256sum=d49441d035de2e04140f634bc3e4055d0ac59a05cd095cbb0717c3e36e16ed4c \
-    gomod://k8s.io/streaming;version=v0.37.2;sha256sum=ba93b12e4b10de8d208e1b2f7db8e83bde60bf13e110f87ac106b500387fc97f \
+    gomod://k8s.io/streaming;version=v0.37.3;sha256sum=015f05542207baf8bbb6e5a2c2675d108154d77cd40187a2060422a788b003a6 \
     gomod://k8s.io/utils;version=v0.0.0-20260626114624-be93311217bd;sha256sum=11b292d2a6f02494c4d543c726426c307ad3901a7a781ab3fabeae40fd647840 \
-    gomod://mvdan.cc/sh/v3;version=v3.14.1;sha256sum=744b518b28db4b256f88954b7f5461fe2d2822f6f5818b137887bf9713175e25 \
+    gomod://mvdan.cc/sh/v3;version=v3.15.0;sha256sum=5e71f180736bc811921f991f4320f5e10aad16d25cb084ebc4258055f8a508e5 \
     gomod://resenje.org/singleflight;version=v0.4.3;sha256sum=5565b9b329564e28d3a2414c4844d2f4573c14800121bc40a98328af95cf6ed1 \
     gomod://sigs.k8s.io/json;version=v0.0.0-20250730193827-2d320260d730;sha256sum=7cec6eae3e4e4c9c1e0a009eef200740990fafbcb9cab081eb18ce32f6e7a7b9 \
     gomod://sigs.k8s.io/randfill;version=v1.0.0;sha256sum=31dbbfc44ce12f78f1b68d6bbeed8526aa73c53243353d44d50b2532c828f5f1 \
